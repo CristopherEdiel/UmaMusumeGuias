@@ -1,7 +1,7 @@
 PLANIFICADOR DE HERENCIAS — INSTALACIÓN
 
 1. Sube la carpeta PlanificadorHerencias completa a:
-   assets/Funcionalidades/PlanificadorHerencias/
+   assets/funcionalidades/PlanificadorHerencias/
 
 2. Mantén esta estructura:
    PlanificadorHerencias/
